@@ -18,7 +18,7 @@ Welcome to the My-Professional-English-Study wiki!
 #### contingent n. （军队的）分遣队；代表团
 adj. 附带的，依情况而定的；偶然（发生）的，可能的
 #### hetero- （人）异性恋的；涉及异性恋的
-#### 
+#### plurality
 #### 
 #### 
 #### 
