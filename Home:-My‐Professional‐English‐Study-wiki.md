@@ -15,15 +15,12 @@ Welcome to the My-Professional-English-Study wiki!
 #### residue 剩余物，残留物
 #### snippet 小片；片断；不知天高地厚的年轻人
 #### contentious 有争议的，引起争论的；爱争论的，好争吵的
-#### contingent n. （军队的）分遣队；代表团
-adj. 附带的，依情况而定的；偶然（发生）的，可能的
+#### contingent n. （军队的）分遣队；代表团。adj. 附带的，依情况而定的；偶然（发生）的，可能的
 #### hetero- （人）异性恋的；涉及异性恋的
 #### plurality n. 多数；复数；兼职；胜出票数
-#### silos [ˈsaɪloʊz] 筒仓
 #### portable adj. 便携式的，轻便的；可移植的，可在不同计算机上使用的
-#### elucidate <正式>阐明，解释
+#### elucidate <正式>阐明，解释  [ɪˈluːsɪdeɪt]
 #### siloed v. 把……存入青贮窖；把……储存在筒仓内（silo 的过去式和过去分词）
 #### silo n. 筒仓；青贮窖；飞弹发射井
 vt. 把……存入青贮窖；把……储存在筒仓
-#### 
 #### 
