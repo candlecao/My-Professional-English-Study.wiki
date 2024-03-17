@@ -12,10 +12,11 @@ Welcome to the My-Professional-English-Study wiki!
 #### top-down
 #### contextualization 情境化
 #### trickle back 逐渐回流：指事物或人慢慢地返回原来的地方或状态
-#### 
-#### 
-#### 
-#### 
+#### residue 剩余物，残留物
+#### snippet 小片；片断；不知天高地厚的年轻人
+#### contentious 有争议的，引起争论的；爱争论的，好争吵的
+#### contingent n. （军队的）分遣队；代表团
+adj. 附带的，依情况而定的；偶然（发生）的，可能的
 #### 
 #### 
 #### 
