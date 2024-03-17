@@ -10,8 +10,8 @@ Welcome to the My-Professional-English-Study wiki!
 #### heterogeneous 有很多种类组成的 adj.
 #### ground-up 自下而上的
 #### top-down
-#### 
-#### 
+#### contextualization 情境化
+#### trickle back 逐渐回流：指事物或人慢慢地返回原来的地方或状态
 #### 
 #### 
 #### 
