@@ -7,5 +7,21 @@ Welcome to the My-Professional-English-Study wiki!
 #### batch datasets --Susan talked about that
 #### reconsiliation of data
 #### digital turn 数字转型
-####
-####
+#### heterogeneous 有很多种类组成的 adj.
+#### ground-up 自下而上的
+#### top-down
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
