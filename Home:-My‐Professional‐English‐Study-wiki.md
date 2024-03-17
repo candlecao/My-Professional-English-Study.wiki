@@ -19,8 +19,8 @@ Welcome to the My-Professional-English-Study wiki!
 adj. 附带的，依情况而定的；偶然（发生）的，可能的
 #### hetero- （人）异性恋的；涉及异性恋的
 #### plurality n. 多数；复数；兼职；胜出票数
-#### 
-#### 
+#### silos [ˈsaɪloʊz] 筒仓
+#### portable adj. 便携式的，轻便的；可移植的，可在不同计算机上使用的
 #### 
 #### 
 #### 
