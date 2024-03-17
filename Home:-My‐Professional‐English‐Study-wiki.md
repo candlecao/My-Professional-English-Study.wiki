@@ -4,8 +4,8 @@ Welcome to the My-Professional-English-Study wiki!
 #### equity and inclusion 公平和包容性
 #### a passing familiarity
 #### ingest 摄取
-####
-####
-####
+#### batch datasets --Susan talked about that
+#### reconsiliation of data
+#### digital turn 数字转型
 ####
 ####
