@@ -1,2 +1,4 @@
 Welcome to the My-Professional-English-Study wiki!
 #### hosting 托管 n.
+#### technology stack 技术栈
+#### equity and inclusion 公平和包容性
