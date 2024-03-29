@@ -24,3 +24,5 @@ Welcome to the My-Professional-English-Study wiki!
 #### silo n. 筒仓；青贮窖；飞弹发射井。vt. 把……存入青贮窖；把……储存在筒仓
 #### 
 ingest, granular, defunct, backslash, slash sprit, propagate, multivariate, indigenous, bequeath, precedent, revoked, precedence, freelance, suite, amenities, time slot
+
+semicolon, asterisk
