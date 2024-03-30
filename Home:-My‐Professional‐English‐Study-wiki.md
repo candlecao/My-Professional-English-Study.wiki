@@ -26,4 +26,4 @@ Welcome to the My-Professional-English-Study wiki!
 ingest, granular, defunct, backslash, slash sprit, propagate, multivariate, indigenous, bequeath, precedent, revoked, precedence, freelance, suite, amenities, time slot
 
 ### Mar 29, 2024
-semicolon, asterisk, rehearse, cursor, rectangle, abort
+semicolon, asterisk, rehearse, cursor, rectangle, abort, single quotes
