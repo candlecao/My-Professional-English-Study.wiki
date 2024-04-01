@@ -23,7 +23,10 @@ Welcome to the My-Professional-English-Study wiki!
 #### siloed v. 把……存入青贮窖；把……储存在筒仓内（silo 的过去式和过去分词）
 #### silo n. 筒仓；青贮窖；飞弹发射井。vt. 把……存入青贮窖；把……储存在筒仓
 #### 
-ingest, granular, defunct, backslash, slash sprit, propagate, multivariate, indigenous, bequeath, precedent, revoked, precedence, freelance, suite, amenities, time slot
+ingest, granular, backslash, slash sprit, propagate, multivariate, indigenous, bequeath, precedent, revoked, precedence, freelance, suite, amenities, time slot
 
 ### Mar 29, 2024
-semicolon, asterisk, crawler, rehearse, recursive, cursor, rectangle, abort, indicative mood, middleware, single quotes, full-fledged, gist, disambiguation, heuristics, rewind, dubious,launder
+semicolon, asterisk, crawler, rehearse, recursive, cursor, rectangle, abort, indicative mood, middleware, single quotes, full-fledged, gist, disambiguation, heuristics, rewind, dubious, launder, defunct, sprit, freelance
+
+***
+Please make an article(with strong sense of story) using the words/phrases:
