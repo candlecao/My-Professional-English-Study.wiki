@@ -28,6 +28,6 @@ ingest, granular, backslash, slash sprit, propagate, multivariate, indigenous, b
 ### Mar 29, 2024
 semicolon, asterisk, crawler, rehearse, recursive, cursor, rectangle, abort, indicative mood, middleware, single quotes, full-fledged, gist, disambiguation, heuristics, rewind, dubious, launder, defunct, sprit, freelance
 ### April 1, 2024
-judicious portfolio parenthesis parentheses parenthesis inspect reinforceTheImpression invoke snippet be_adapted_to
+judicious portfolio parenthesis parentheses parenthesis inspect reinforceTheImpression invoke snippet be_adapted_to inquire_of_sb.
 ***
 Please make an article(with strong sense of story) using the words/phrases:
