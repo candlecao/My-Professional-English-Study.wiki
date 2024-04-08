@@ -28,7 +28,9 @@ ingest, granular, backslash, slash sprit, propagate, multivariate, indigenous, b
 ### Mar 29, 2024
 semicolon, asterisk, crawler, rehearse, recursive, cursor, rectangle, abort, indicative mood, middleware, single quotes, full-fledged, gist, disambiguation, heuristics, rewind, dubious, launder, defunct, sprit, freelance
 ### April 1, 2024
-judicious portfolio parenthesis parentheses parenthesis inspect reinforceTheImpression invoke snippet be_adapted_to inquire_of_sb. syllabification consolation disponible Belgium ground-truth minuscule proofread treble clef vowel comply_with syllable liturgical marginalia invert mapping_cardinality
+judicious portfolio parenthesis parentheses inspect reinforce-The-Impression invoke snippet be_adapted_to inquire_of_sb. syllabification consolation disponible Belgium ground-truth minuscule proofread treble-clef vowel comply_with syllable liturgical marginalia invert mapping_cardinality gist fledge Greedy—Heuristics rewind dubious sprit
 * substantially granular entity in cantusDB is a chant
 ***
-Please make an article(with strong sense of story) using the words/phrases:
+Please make an article(with strong sense of story) using the words/phrases, and
+please note, more than one word connected with underscore or dash may hint a phrase.
+As below:
