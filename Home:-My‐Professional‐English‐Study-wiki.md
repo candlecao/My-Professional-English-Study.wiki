@@ -31,7 +31,7 @@ semicolon, asterisk, crawler, rehearse, recursive, cursor, rectangle, abort, ind
 judicious portfolio parenthesis parentheses inspect reinforce-The-Impression invoke snippet be_adapted_to inquire_of_sb. syllabification consolation disponible Belgium ground-truth minuscule proofread treble-clef vowel comply_with syllable liturgical marginalia invert mapping_cardinality gist fledge Greedy—Heuristics rewind dubious sprit
 * substantially granular entity in cantusDB is a chant
 ### April 9, 2024
-
+encrypt decrypt
 ***
 Please make an article(with strong sense of story) using the words/phrases, and
 please note, more than one word connected with underscore or dash may hint a phrase.
