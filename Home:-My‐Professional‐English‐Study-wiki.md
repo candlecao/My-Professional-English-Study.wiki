@@ -35,6 +35,7 @@ judicious portfolio parenthesis parentheses inspect reinforce-The-Impression inv
 encrypt decrypt lexeme sparse grammatically spreadsheet agile agility cost_effective exploratory data_in_a_canonical_form_for_querying_and_inference as_opposed_to cartridge on-the-fly wrangling(争吵) heterogeneously(不同类地) conjugate synopsis burgeoning prerequisites
 ### May, 2024
 elicit: to get information or a reaction from sb, often with difficulty
+codex
 
 * Daily English:<br>
 spinoff=sequel hodophobia from_scratch soy_lecithin propionate monotonous scout offertory omnivorous tipping-bucket eccentric crate burro saguaro squander consultancy 
